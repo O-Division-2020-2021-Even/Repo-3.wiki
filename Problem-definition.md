@@ -3,14 +3,14 @@
 
 ##  1.1}Question and answers
 
-**Table 1.1 Question and answers**
+**Table 1.1 Question and answers** 
 
 |Sl.No| Questions | Answers |Objective/constraint/function|
 |-----|-----------|---------|-----------------------------|
 |1.|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
 |2.|Machine should be fixed or portable?|The Machine should be fixed|Objective|
 |3.|What should be the maximum weight of Machine?|Less than 2.5kgs|Constraint|
-|4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
+|4.|Whshould be the Size of Machine?at |Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
 |5.|How many cups should be crushed per minute?|At least two 6 cups per minute|Constraint|
 |6.|What should be the size of the cups used?|It must crush the cups of size 100ml,150ml,350ml|Constraint|
 |7.|Should the machine be user friendly?|Yes|Objective|
@@ -37,3 +37,18 @@
 |2.|despensing of crushed cups in bin|
 |3.|indication of process completion|
 |4.|indication of machine on/off|
+
+
+## Problem definition version 1.1
+Design a automatic cup crushing machine which is user friendly ,hygneic and efficient.
+
+##  1.4}Identify constraints
+  **Table1.4: Identified Constraints**
+
+|SI.NO|Constraints|
+|-----|-----------|
+|1.|The machine weight must be less than 2.5kg|
+|2.|The dimensions of machine must be 1.5ft*1.5ft*1.5ft|
+|3.|At least 6cups should be crushed per minute|
+|4.|The size of the cups must be 100ml 150ml 350ml|
+|5.|It can cost upto Rs.5000|
